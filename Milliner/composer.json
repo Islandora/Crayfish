@@ -15,22 +15,22 @@
         "php": "^8.4.1",
         "psr/http-message": "^2.0",
         "psr/log": "^3.0",
-        "symfony/dotenv": "8.1.*",
+        "symfony/dotenv": "8.2.*",
         "symfony/flex": "^2.11",
-        "symfony/framework-bundle": "8.1.*",
+        "symfony/framework-bundle": "8.2.*",
         "symfony/monolog-bundle": "^4.0",
-        "symfony/runtime": "8.1.*",
-        "symfony/security-bundle": "8.1.*",
-        "symfony/string": "8.1.*",
-        "symfony/translation": "8.1.*",
-        "symfony/yaml": "8.1.*"
+        "symfony/runtime": "8.2.*",
+        "symfony/security-bundle": "8.2.*",
+        "symfony/string": "8.2.*",
+        "symfony/translation": "8.2.*",
+        "symfony/yaml": "8.2.*"
     },
     "require-dev": {
         "donatj/mock-webserver": "^2.10",
         "phpspec/prophecy-phpunit": "^2.5",
         "phpunit/phpunit": "^13.0",
         "squizlabs/php_codesniffer": "^4.0",
-        "symfony/phpunit-bridge": "8.1.*"
+        "symfony/phpunit-bridge": "8.2.*"
     },
     "authors": [
         {
