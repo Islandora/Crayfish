@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "daa9d2b3a0dfe6f8d1ad935740b5a722",
+    "content-hash": "81beb4a1edf8b51f83edf30a112af2e2",
     "packages": [
         {
             "name": "easyrdf/easyrdf",
