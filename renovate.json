@@ -9,6 +9,13 @@
   "lockFileMaintenance": {
     "enabled": true
   },
+  "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "groupName": "GitHub Actions non-major updates"
+    }
+  ],
   "automerge": true,
   "automergeSchedule": [
     "* * * * *"
