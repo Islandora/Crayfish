@@ -52,7 +52,7 @@ jobs:
         working-directory: Milliner
     services:
       activemq:
-        image: islandora/activemq:main@sha256:25a92142255641e307655b28cabfc75e489176099c6bb68cb8f84fa27f61af1a
+        image: islandora/activemq:main@sha256:78b4df5e41182f82475a7b8257b9b54b68a6da2aa64df8ec7972380a07f45d40
         options: >-
           --health-interval 5s
           --health-timeout 5s
